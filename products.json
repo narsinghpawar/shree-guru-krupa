@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Classmate Notebook A4 - 200 Pages",
+    "brand": "Classmate",
+    "category": "Notebooks",
+    "price": 145,
+    "mrp": 160,
+    "rating": 4.8,
+    "reviews": 124,
+    "stock": 25,
+    "image": "https://bf1af2.akinoncloudcdn.com/products/2025/01/28/166743/7dd6685a-f41e-4d9d-aab8-175e25bd5b32_size3840_cropCenter.jpg",
+    "popularity": 100
+  },
+  {
+    "id": 2,
+    "name": "Camlin Geometry Box",
+    "brand": "Camlin",
+    "category": "Accessories",
+    "price": 85,
+    "mrp": 100,
+    "rating": 4.5,
+    "reviews": 85,
+    "stock": 15,
+    "image": "https://bf1af2.a-cdn.akinoncloud.com/products/2024/12/14/214110/95d166ec-094b-4c2c-9f94-87d75db0ba3a_size3840_cropCenter.jpg",
+    "popularity": 90
+  },
+  {
+    "id": 3,
+    "name": "Apsara Platinum Pencils Pack",
+    "brand": "Apsara",
+    "category": "Pencils",
+    "price": 50,
+    "mrp": 60,
+    "rating": 4.6,
+    "reviews": 65,
+    "stock": 0,
+    "image": "https://ii1.pepperfry.com/media/catalog/product/a/p/800x880/Apsara-Platinum-Pencils-Extra-Dark-_8901324013849-1370504614Pmq9wF.jpg",
+    "popularity": 80
+  },
+  {
+    "id": 4,
+    "name": "Cello Ball Pen Blue Pack",
+    "brand": "Cello",
+    "category": "Pens & Refills",
+    "price": 40,
+    "mrp": 50,
+    "rating": 4.4,
+    "reviews": 42,
+    "stock": 30,
+    "image": "https://web.truewholesale.in/storage/product-images/17248404810.jpg",
+    "popularity": 70
+  },
+  {
+    "id": 5,
+    "name": "Camlin Water Colour Kit",
+    "brand": "Camlin",
+    "category": "Art & Craft",
+    "price": 120,
+    "mrp": 140,
+    "rating": 4.7,
+    "reviews": 55,
+    "stock": 12,
+    "image": "https://itsybitsy.in/cdn/shop/products/43_1800x1800.jpg?v=1607608345",
+    "popularity": 85
+  },
+  {
+    "id": 6,
+    "name": "Classmate Long Notebook",
+    "brand": "Classmate",
+    "category": "Notebooks",
+    "price": 65,
+    "mrp": 75,
+    "rating": 4.5,
+    "reviews": 38,
+    "stock": 20,
+    "image": "https://m.media-amazon.com/images/I/5112rVbBHNL._SL500_.jpg",
+    "popularity": 75
+  }
+]
